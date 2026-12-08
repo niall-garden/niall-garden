@@ -2,7 +2,7 @@
 title: solo leveling 🌿
 date: 2026-05-29T13:17:00
 tags:
-  - poem
+  - poems
 draft:
 cssclasses:
   - narrow-justified

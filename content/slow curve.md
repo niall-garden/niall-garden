@@ -2,10 +2,10 @@
 title: slow curve
 date: ""
 tags:
-  - poem
   - window_poems
   - fatherhood
   - 🪴
+  - poems
 status: shrub
 ---
 

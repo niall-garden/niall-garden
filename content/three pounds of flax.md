@@ -1,8 +1,8 @@
 ---
 title: three pounds of flax
 tags:
-  - poem
   - buddhism
+  - poems
 date: 2024-07-16
 stage: sapling
 draft:
