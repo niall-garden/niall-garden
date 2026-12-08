@@ -29,6 +29,6 @@ against the cold glass of the tank,
 it cannot be put back into the spawning  
 pool in Ringo's head. The octopus is  
 no longer a notion, a petition. It's  
-a song now. Just little push, a collective  
+a song now. Just a little push, a collective  
 four-man heave, and it will harden  
 into prickly black wax.  
