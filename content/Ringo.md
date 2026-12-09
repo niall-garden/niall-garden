@@ -4,7 +4,7 @@ date: 2026-12-08T21:58:00
 tags:
   - poems
   - the_beatles
-  - verticle_slice
+  - vertical_slice
 draft: false
 ---
 has something he wants to share. Just  
