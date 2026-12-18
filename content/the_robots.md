@@ -4,6 +4,7 @@ date: 2026-12-18T22:58:00
 tags:
   - poems
   - 🌿
+  - vertical_slice
 draft: false
 ---
 are doing Qi Gong on the rooftop.  

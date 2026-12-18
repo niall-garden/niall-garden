@@ -5,6 +5,7 @@ tags:
   - poems
   - the_beatles
   - vertical_slice
+  - 🪴
 draft: false
 ---
 has something he wants to share. Just  
@@ -16,7 +17,7 @@ the two Georges, Ringo and Ringo's silly
 octopus song. He plays it. Sheepishly.  
 Giggles. Just a verse and then the arse  
 falls out of it. George steps over, picks  
-it back up, cradles it in his palms, knocks  
+it back up, cradles it in his palms, taps   
 it on its side, places an ear against it.  
 There it is –⁠ the chorus, the refrain,  
 the way back. Ringo can't hide it any more,  
@@ -32,3 +33,5 @@ no longer a notion, a petition. It's
 a song now. Just a little push, a collective  
 four-man heave, and it will harden  
 into prickly black wax.  
+
+🪴
